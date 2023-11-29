@@ -1,6 +1,6 @@
-# Following
+# Search
 
-* Logged in users should be able to follow other users they want to receive updates from
+* Users should be able to search and filter by name of a gallery and/or name of a gallery creator
 
 # Chat
 
