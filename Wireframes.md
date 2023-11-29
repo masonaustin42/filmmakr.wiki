@@ -12,7 +12,7 @@
 
 # User Portfolio Page
 
-![User Portfolio Page](https://github.com/masonaustin42/filmmakr/assets/135888049/6e3739c6-8f35-401e-b7a6-02822757e813)
+![User Portfolio Page](https://github.com/masonaustin42/filmmakr/assets/135888049/a653cbed-f9dd-4c42-8528-6dc9d4e11c58)
 
 # Log In Modal
 
