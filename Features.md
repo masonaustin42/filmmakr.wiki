@@ -10,7 +10,3 @@ Filmmakr is a portfolio/media delivery site designed for Film Makers that need a
 ## Gallery Items
 * Users with existing Galleries should be able to add other miscellaneous media to the galleries, such as raw footage from their event or other misc. clips of audio or video
 * Gallery owners should be able to update and delete additional items
-
-## User Profiles
-* Users can optionally upload a profile picture, profile background picture, and a biography to display on their profile page.
-* Profile pages will display all galleries that the user has designated to be public
